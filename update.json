@@ -1,10 +1,10 @@
 {
     "version": "0.1.10",
-    "notes": "Version 0.1.10 patch: fixed recommended focus daily reset, percentage tooltip, and bar animation; disabled secondary focus.",
-    "pub_date": "2026-12-25T10:17:00Z",
+    "notes": "Version 0.1.10 patch: refactored Horse Studies (3-part) and Insect Studies (2-part) exercises.",
+    "pub_date": "2026-12-25T11:39:00Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4Rm8vZldoc2JmNGFZU0JSbnNIN3ZQMGMxYkYzT1lVMStFdnllVldUckhnb2YyUEU5ZFBNUm5ZeUhuT0dldXFMTTZOaFJLSFZJd3Jwc3NmSksvKzkzWndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkzODIxCWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQpJYXVEVkRxY0szdGxtSmpDSmd6WmlrK3YxUm93aFJzVmRFM1V2SDhBQXZFYVpEbFl0ODAyWGZpaW9keiszRndoZ2RWWFJGbDRMQnhuQlhNRlhab2REUT09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4Rmw5cHhPQjQzY1I2RkJELzNsQ3d1c0xHY2lxeU1sKzB5b0V0bkpMUkgzTDdhV2wvL2ZFNWdRZDlPUWY0SkdQUlY0dUZWQklIcUF2cnhoYWQvbFk4OHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4NzM2CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQozNFhhbVBzM0NzR0tTVnhTYm0wM2oxbGx0T2V2ZEttTXl2SzNnQmh2dnF6cWxlbS9lbzRZWWJKRENuUDZSVHBkeVNSa1Q5cWFoaE52eDRxcVpCbEhDQT09Cg==",
             "url": "https://github.com/1rfan11/StatSketch/releases/download/v0.1.10/StatSketch_0.1.10_x64-setup.exe"
         }
     }
