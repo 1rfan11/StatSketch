@@ -1,10 +1,10 @@
 {
     "version": "0.1.10",
-    "notes": "Version 0.1.10 patch: refined the drapery reference-selection wording in Fabric & Drapery Studies.",
-    "pub_date": "2026-10-22T13:15:43Z",
+    "notes": "Version 0.1.10 patch: refined Horse Studies exercise (id: 47) steps, tags, and copy.",
+    "pub_date": "2026-12-25T09:10:00Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RnRCYklVNnFxQXZrbG9GTzByMy92bGd5RWVyQklXdk40UnVtL2dNNUVFd1JPdjF4dlZERFR3OTRjMmFZa2U5NVR4bVkyS3BSUnBSeFh1SlZ6Z3dzeVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjc0OTA3CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQpSVEtWNUQwakdtWnYvbUVqMDBHNUdQRzZlRTkvQ2NSU0dvdmJtL1FOcmlCNUZPdW12SmNTNTA4MlVUMk03TGd0NjRDamFlSndSWUc2T3p4dG1FcVVDQT09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RnRCS3pRa0RBR2RmeEdkd29PdlVvbWRORzZHeWF5NndGWGNpU1ppRzZML2hveDFFNDBCNmNUd3AxOFlCS1J6NFRGeGNCSkFmd2ZaRDU0b2lJUU5JUXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg5NzkwCWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQowVlJ5UHNZU0IvM2lTRmFjSG9ialc1ZGRXZFE5d091ZmYvcENWYUpHb2JkdFJnYnprNERNLzBJaGFHWGhnUWkzYUQ5aElNSmoyYjNsUzRIbHpiaEVDQT09Cg==",
             "url": "https://github.com/1rfan11/StatSketch/releases/download/v0.1.10/StatSketch_0.1.10_x64-setup.exe"
         }
     }
