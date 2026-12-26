@@ -1,10 +1,10 @@
 {
     "version": "0.1.10",
-    "notes": "Version 0.1.10 patch: polished Insect Studies steps and expanded Subject Catalog by insect type.",
-    "pub_date": "2026-12-25T12:05:00Z",
+    "notes": "Version 0.1.10 patch: fixed Core Proficiency Recommended Focus daily reset & animation; added Project Mode with infinite pan/zoom Workspace, sticky notes, images, and study tools (Color Picker, Grayscale, Posterize, Flip, Grid).",
+    "pub_date": "2026-12-26T12:22:00Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RmkvWWg0dkphUCswVTBWNjcrU1FHZC9WbU5yUUEzamlXQTQxcFhYTk91Qy95QVArVE84Y0lHM0UyaXRjT3J4SWFmdTRPaDArc3dFN0VHQ2xkTnpEbEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwMzE0CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQpjYVpqTmNQSTA4QkI0OCt2WWJtT1NiZEFEYkxKdVlUYmxYbVQwZXl5TzhWakRZM0JmcFZtQkxuSUdLeTBXTkxYYk80ZDZoSC9nR1dmaGFnaEVqRXhEdz09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4Rml3SG5tWmM3dWxIbWl1a25Rc0tteTQ4b2pQUEZiWm1QZGVSVm1ZMUM5V1RkVU9YT1ZTM25WY3AyQVN1Qk9rSkxkR01HcExaY3l0RkNUMVAzdmdOQ3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg3NjA2CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQp3Zlc0ZldBTzAzOWpEbHNlT1YzaWxKU2VLdVo0ZG93djBMVU16NzAzajU2Y1FxVzNSb3k2bUxPRENjZ3NZK2VrdGdPRXk4cVV1blpiMVo5YVNIWmtEQT09Cg==",
             "url": "https://github.com/1rfan11/StatSketch/releases/download/v0.1.10/StatSketch_0.1.10_x64-setup.exe"
         }
     }
