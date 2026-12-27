@@ -1,10 +1,10 @@
 {
     "version": "0.1.10",
-    "notes": "Version 0.1.10 patch: fixed Core Proficiency Recommended Focus daily reset & animation; added save-agnostic Project Mode with infinite pan/zoom Workspace, sticky notes, images, .txt drag-drop, Undo/Redo, Copy/Paste, Composition Grids, Posterize, Color Posterize, Opacity, and Perspective.",
-    "pub_date": "2026-12-27T11:27:00Z",
+    "notes": "Version 0.1.10 patch: Workspace improvements including click-to-select items, centered auto-growing sticky notes with handwritten font, sharper zoomed text, better resize grip, opacity slider, grid and posterize option menus with grid opacity control, recent eyedropper color dots, and smoother debounced/periodic saving on deselect, edits, project switch, and app close.",
+    "pub_date": "2026-12-27T12:41:19Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RnJ6ellnYk9EMmRIVHhUcExEdFlVRkZhK3JhZHJMRmRpMWpSOFdXNVBmQWRiUS9qMXFLUFowU2YzM0N3YUM5Q1JPdEFRNCtPdWE3VXpqVjNzK244eFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcwNzY2CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQpWSVcralZ5cFNtQ3lvNkpzSkE1SEFrcW45MitMS1BLWFRkTzY4RjhtYXB5dTcvMFEzSjJWOWxhYkNuRXhHaDFuSEpiRDNzWXc4SkZmYmFjUDZ2YUZEUT09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RnVqZm5lckxXVlRKdzFmWHQ4d05DTUM5dUlNOUxabXJLSHhUeTVDay9kMVhKMUwrdXROU1YzdGQvVGFGSXF0UU0zSi9RRzJ5M0JMTm1YREh5UVBFbGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc1Mjc0CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQpQRnhEbmR6ZUZHVnd5Q1JkS3U5ajliNmc4MVhnbDBsTWVHSURlNi9hSkxDNHY4SzNORXVUOWZXekZDbVFhMGhHZVpJbVRadHRmVUJyTDZ2NEtXWFNEUT09Cg==",
             "url": "https://github.com/1rfan11/StatSketch/releases/download/v0.1.10/StatSketch_0.1.10_x64-setup.exe"
         }
     }
