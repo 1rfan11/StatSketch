@@ -1,10 +1,10 @@
 {
     "version": "0.1.10",
-    "notes": "Version 0.1.10 patch: grid and posterize option menus stay open for quick switching, and composition grid lines stay crisp and visible at every zoom level.",
-    "pub_date": "2026-12-27T12:49:22Z",
+    "notes": "Version 0.1.10 patch: perspective tool opens a side menu with 1/2/3-point views, line opacity and line count; smoother cached perspective rendering with larger VP grab areas and fixed lines while panning; removed box select icon and optimized workspace undo snapshots for smoother flipping.",
+    "pub_date": "2026-12-27T13:16:16Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RnN5YWd3TVhGMGNRbjcycjdwd2lDUEI3aE5YSW1YS2dvUHY0UHpHOHB1OHltSWpQNzNCc0E0TGxnVi9rRGdvdzJic1hKa0hZbVJoSGExb3ZiMkE5ZEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc1NzU4CWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQpGbkZIaVlCWlVJQWxmSmpSM3FRSm1kb2JFOUo0ZU1rbUdzcHNESjdqekhmS2gweXVRMzhsL3g2ZXQ3YWtEVVVPa05QemlLTlM3TzFJMGNNV0RqNXNCdz09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUmpmYWl5QmJ4RmxSR3F1ZkhYYTVYTzFZcUtKc0gvRFRvcFcrQ0hRMnFpMzR0MEVJVlNHcG1HSS9zWjBBS3RpOC9hU2RkNHhEUFd6RmNRTHhDMWo2MDNhMlFqVHpCNmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc3MzcxCWZpbGU6U3RhdFNrZXRjaF8wLjEuMTBfeDY0LXNldHVwLmV4ZQppTVl0R1NobDQ1aTJzWHNUMnlBNXpPVllZMmlvak4vTUFUbU15VWEwSDliWVJLTVhlWE9JdHU5cXd6YWtYdXBIWlJ5WFRpa1c3akJMVHM4eFdOcTFBZz09Cg==",
             "url": "https://github.com/1rfan11/StatSketch/releases/download/v0.1.10/StatSketch_0.1.10_x64-setup.exe"
         }
     }
